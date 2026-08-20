@@ -1,0 +1,102 @@
+{
+  "champion_model": "Gradient Boosting",
+  "benchmark_comparison": {
+    "Logistic Regression": {
+      "accuracy": 0.9453,
+      "precision": 0.9587,
+      "recall": 0.9587,
+      "f1_score": 0.9587,
+      "roc_auc": 0.9871
+    },
+    "Random Forest": {
+      "accuracy": 0.9313,
+      "precision": 0.9329,
+      "recall": 0.9658,
+      "f1_score": 0.9491,
+      "roc_auc": 0.9847
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.9433,
+      "precision": 0.9572,
+      "recall": 0.9572,
+      "f1_score": 0.9572,
+      "roc_auc": 0.9872
+    }
+  },
+  "champion_metrics": {
+    "accuracy": 0.9433,
+    "precision": 0.9572,
+    "recall": 0.9572,
+    "f1_score": 0.9572,
+    "roc_auc": 0.9872
+  },
+  "top_feature_importances": {
+    "previous_recovery_rate": 0.7598,
+    "days_overdue": 0.0713,
+    "successful_transactions": 0.0557,
+    "failed_transactions": 0.036,
+    "previous_payment_delay": 0.016,
+    "recent_activity": 0.0109,
+    "amount_deviation": 0.0081,
+    "transaction_amount": 0.0074,
+    "retry_count": 0.0067,
+    "customer_age_days": 0.0062,
+    "average_transaction_amount": 0.0061,
+    "previous_transactions": 0.0054,
+    "invoice_age": 0.0048,
+    "payment_method_upi": 0.0028,
+    "payment_method_card": 0.001,
+    "payment_method_emi": 0.0006,
+    "payment_method_netbanking": 0.0005,
+    "customer_segment_smb": 0.0003,
+    "customer_segment_mid_market": 0.0002,
+    "customer_segment_enterprise": 0.0,
+    "customer_segment_retail": 0.0,
+    "payment_method_wallet": 0.0
+  },
+  "numerical_features": [
+    "customer_age_days",
+    "previous_transactions",
+    "successful_transactions",
+    "failed_transactions",
+    "previous_recovery_rate",
+    "transaction_amount",
+    "average_transaction_amount",
+    "amount_deviation",
+    "days_overdue",
+    "invoice_age",
+    "retry_count",
+    "previous_payment_delay",
+    "recent_activity"
+  ],
+  "categorical_features": [
+    "customer_segment",
+    "payment_method"
+  ],
+  "all_transformed_features": [
+    "customer_age_days",
+    "previous_transactions",
+    "successful_transactions",
+    "failed_transactions",
+    "previous_recovery_rate",
+    "transaction_amount",
+    "average_transaction_amount",
+    "amount_deviation",
+    "days_overdue",
+    "invoice_age",
+    "retry_count",
+    "previous_payment_delay",
+    "recent_activity",
+    "customer_segment_enterprise",
+    "customer_segment_mid_market",
+    "customer_segment_retail",
+    "customer_segment_smb",
+    "payment_method_card",
+    "payment_method_emi",
+    "payment_method_netbanking",
+    "payment_method_upi",
+    "payment_method_wallet"
+  ],
+  "dataset_size": 15000,
+  "test_size": 3000
+}
